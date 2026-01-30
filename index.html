@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ELITE — Remeras oversize PIMA</title>
+  <meta name="description" content="Remeras oversize premium en algodón PIMA. Diseño limpio, caída perfecta y calidad que se siente. Venta online en Argentina." />
+
+  <style>
+    :root{
+      --bg:#0b0b0c;
+      --panel:#101012;
+      --text:#f3f3f4;
+      --muted:#b8b8bd;
+      --line:rgba(255,255,255,.12);
+      --accent:#ffffff;
+      --shadow: 0 20px 60px rgba(0,0,0,.55);
+      --radius: 18px;
+      --max: 1120px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Helvetica Neue", "Noto Sans", "Liberation Sans", sans-serif;
+      background: radial-gradient(1200px 600px at 70% -10%, rgba(255,255,255,.09), transparent 60%),
+                  radial-gradient(900px 500px at 10% 0%, rgba(255,255,255,.06), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      letter-spacing: .2px;
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:var(--max); margin:0 auto; padding:0 20px}
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(11,11,12,.62);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:16px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      font-weight:700; letter-spacing:.28em;
+      text-transform:uppercase;
+      font-size:14px;
+    }
+    .brand .mark{
+      width:34px; height:34px; border-radius:12px;
+      border:1px solid var(--line);
+      display:grid; place-items:center;
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02));
+    }
+    .menu{
+      display:flex; gap:18px; align-items:center;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .menu a{padding:8px 10px; border-radius:10px}
+    .menu a:hover{background: rgba(255,255,255,.06); color:var(--text)}
+    .cta{
+      display:flex; align-items:center; gap:10px;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 16px;
+      border-radius: 14px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      font-weight:600;
+      font-size:14px;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      cursor:pointer;
+      user-select:none;
+    }
+    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.2)}
+    .btn.primary{
+      background: var(--accent);
+      color:#0b0b0c;
+      border-color: transparent;
+    }
+    .btn.primary:hover{background: rgba(255,255,255,.92)}
+    .btn.small{padding:10px 14px; border-radius: 12px}
+
+    /* HERO */
+    .hero{
+      padding: 56px 0 26px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 26px;
+      align-items: stretch;
+    }
+    .hero-copy{
+      padding: 28px 0;
+    }
+    .kicker{
+      display:inline-flex; gap:10px; align-items:center;
+      color:var(--muted);
+      font-size:13px;
+      border: 1px solid var(--line);
+      padding:8px 12px;
+      border-radius:999px;
+      background: rgba(255,255,255,.03);
+    }
+    .dot{
+      width:6px; height:6px; border-radius:50%;
+      background: rgba(255,255,255,.75);
+    }
+    h1{
+      margin: 18px 0 10px;
+      font-size: clamp(34px, 4vw, 56px);
+      line-height:1.02;
+      letter-spacing:-.03em;
+      text-transform:uppercase;
+    }
+    .sub{
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height:1.6;
+      max-width: 52ch;
+    }
+    .price{
+      display:flex; align-items:baseline; gap:10px;
+      margin: 18px 0 18px;
+    }
+    .price strong{
+      font-size: 26px;
+      letter-spacing:-.02em;
+    }
+    .price span{color:var(--muted); font-size:14px}
+    .hero-actions{display:flex; gap:12px; flex-wrap:wrap}
+    .hero-note{
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .hero-media{
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.02));
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      min-height: 420px;
+      position:relative;
+    }
+    .hero-media::after{
+      content:"";
+      position:absolute; inset:0;
+      background: radial-gradient(500px 260px at 70% 20%, rgba(255,255,255,.16), transparent 55%);
+      pointer-events:none;
+    }
+    .hero-media img{
+      width:100%; height:100%; object-fit:cover;
+      opacity:.92;
+      filter: contrast(1.05) saturate(.95);
+      transform: scale(1.03);
+    }
+    .hero-badge{
+      position:absolute; left:16px; bottom:16px;
+      border:1px solid var(--line);
+      background: rgba(11,11,12,.55);
+      padding:10px 12px;
+      border-radius: 14px;
+      backdrop-filter: blur(10px);
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    /* SECTION */
+    section{padding: 44px 0}
+    .section-title{
+      display:flex; justify-content:space-between; align-items:flex-end; gap:16px;
+      margin-bottom: 16px;
+    }
+    .section-title h2{
+      margin:0;
+      font-size: 18px;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      color: var(--text);
+    }
+    .section-title p{
+      margin:0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .card{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius: var(--radius);
+      padding: 18px;
+      overflow:hidden;
+    }
+    .card h3{
+      margin: 0 0 8px;
+      font-size: 15px;
+      letter-spacing:.04em;
+      text-transform:uppercase;
+    }
+    .card p{
+      margin:0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height:1.6;
+    }
+
+    /* PRODUCTS */
+    .products{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .product{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius: var(--radius);
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      min-height: 420px;
+    }
+    .product .thumb{
+      height: 250px;
+      background: rgba(255,255,255,.04);
+      border-bottom: 1px solid var(--line);
+      position:relative;
+      overflow:hidden;
+    }
+    .product .thumb img{
+      width:100%; height:100%; object-fit:cover;
+      opacity:.95;
+      filter: contrast(1.05) saturate(.95);
+    }
+    .pill{
+      position:absolute; top:14px; left:14px;
+      border: 1px solid var(--line);
+      background: rgba(11,11,12,.55);
+      backdrop-filter: blur(10px);
+      color: var(--text);
+      font-size: 12px;
+      padding: 7px 10px;
+      border-radius: 999px;
+    }
+    .product .body{
+      padding: 16px;
+      display:flex; flex-direction:column; gap: 10px;
+      flex:1;
+    }
+    .product .name{
+      font-weight:700;
+      letter-spacing:.02em;
+    }
+    .product .meta{
+      display:flex; align-items:center; justify-content:space-between;
+      color: var(--muted);
+      font-size: 14px;
+      margin-top:auto;
+      gap: 10px;
+    }
+    .product .meta strong{color:var(--text)}
+    .product .actions{display:flex; gap:10px; flex-wrap:wrap; margin-top: 6px}
+
+    /* TABLE */
+    .table-wrap{
+      overflow:auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.02);
+    }
+    table{
+      width:100%;
+      border-collapse: collapse;
+      min-width: 560px;
+    }
+    th, td{
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      text-align:left;
+      font-size: 14px;
+    }
+    th{
+      color: var(--muted);
+      font-weight:600;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      font-size:12px;
+    }
+    tr:last-child td{border-bottom:none}
+
+    /* STEPS */
+    .steps{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .step{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius: var(--radius);
+      padding: 18px;
+      display:flex; gap:12px;
+      align-items:flex-start;
+    }
+    .step .num{
+      width:34px; height:34px;
+      border-radius: 12px;
+      border:1px solid var(--line);
+      display:grid; place-items:center;
+      background: rgba(255,255,255,.03);
+      font-weight:700;
+    }
+
+    /* FOOTER */
+    footer{
+      padding: 40px 0 54px;
+      border-top: 1px solid var(--line);
+      background: rgba(0,0,0,.14);
+      margin-top: 24px;
+    }
+    .footer-grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 14px;
+      align-items:start;
+    }
+    .footer-links{
+      display:flex; gap:14px; flex-wrap:wrap;
+      color: var(--muted);
+      font-size:14px;
+    }
+    .footer-links a:hover{color:var(--text)}
+    .tiny{color:var(--muted); font-size:13px; line-height:1.6}
+
+    /* RESPONSIVE */
+    @media (max-width: 920px){
+      .hero-grid{grid-template-columns: 1fr; }
+      .hero-media{min-height: 340px}
+      .grid3{grid-template-columns: 1fr; }
+      .products{grid-template-columns: 1fr; }
+      .steps{grid-template-columns: 1fr; }
+      .menu{display:none}
+    }
+  </style>
+</head>
+
+<body>
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="#top">
+          <span class="mark">E</span>
+          <span>ELITE</span>
+        </a>
+
+        <nav class="menu" aria-label="Navegación principal">
+          <a href="#coleccion">Colección</a>
+          <a href="#calidad">Calidad</a>
+          <a href="#talles">Guía de talles</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="cta">
+          <!-- Cambiá el href a tu tienda (Shopify / Tiendanube / MercadoShop / etc.) -->
+          <a class="btn primary small" href="#coleccion">Comprar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <main id="top" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="kicker"><span class="dot"></span> Urbano formal · Algodón PIMA</div>
+          <h1>Oversize premium</h1>
+          <p class="sub">
+            Remeras oversize en <strong>algodón PIMA</strong>, diseño limpio y caída perfecta.
+            Minimalismo que se ve bien de día y de noche. Hechas para durar.
+          </p>
+
+          <div class="price">
+            <strong>USD 29</strong>
+            <span>· Envíos a Argentina</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#coleccion">Comprar ahora</a>
+            <a class="btn" href="#talles">Ver guía de talles</a>
+          </div>
+
+          <div class="hero-note">
+            Stock limitado por color y talle. Pagás online y enviamos a todo el país.
+          </div>
+        </div>
+
+        <div class="hero-media" aria-label="Imagen principal">
+          <!-- Reemplazá por tu imagen real (modelo/producto) -->
+          <img src="https://images.unsplash.com/photo-1520975958225-67b4b08f5e30?auto=format&fit=crop&w=1400&q=80" alt="Modelo con remera oversize" />
+          <div class="hero-badge">
+            Fit oversize real · Costuras reforzadas · PIMA premium
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- BENEFICIOS -->
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>Por qué ELITE</h2>
+        <p>Simple. Premium. Sin ruido.</p>
+      </div>
+
+      <div class="grid3">
+        <div class="card">
+          <h3>Algodón PIMA</h3>
+          <p>Suavidad superior, mejor resistencia y una sensación premium desde el primer uso.</p>
+        </div>
+        <div class="card">
+          <h3>Fit oversize real</h3>
+          <p>Corte amplio con estructura: cae bien y mantiene la forma lavado tras lavado.</p>
+        </div>
+        <div class="card">
+          <h3>Urbano formal</h3>
+          <p>Un básico elegante: combina con jean, cargo o sastrero sin perder actitud.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLECCIÓN -->
+  <section id="coleccion">
+    <div class="container">
+      <div class="section-title">
+        <h2>Colección</h2>
+        <p>Elegí tu color y comprá online.</p>
+      </div>
+
+      <div class="products">
+        <!-- Producto 1 -->
+        <article class="product">
+          <div class="thumb">
+            <span class="pill">PIMA · Oversize</span>
+            <img src="https://images.unsplash.com/photo-1520975693415-35a6b45e4b98?auto=format&fit=crop&w=1400&q=80" alt="Remera oversize negra" />
+          </div>
+          <div class="body">
+            <div class="name">Remera Oversize Negra</div>
+            <p class="tiny">Negro profundo, minimal y versátil. Caída limpia.</p>
+            <div class="meta">
+              <strong>USD 29</strong>
+              <span>S–XL</span>
+            </div>
+            <div class="actions">
+              <!-- Linkear a la ficha del producto -->
+              <a class="btn primary" href="#contacto">Comprar</a>
+              <a class="btn" href="#talles">Talles</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="product">
+          <div class="thumb">
+            <span class="pill">PIMA · Oversize</span>
+            <img src="https://images.unsplash.com/photo-1520975958225-67b4b08f5e30?auto=format&fit=crop&w=1400&q=80" alt="Remera oversize blanca" />
+          </div>
+          <div class="body">
+            <div class="name">Remera Oversize Blanca</div>
+            <p class="tiny">Blanco premium, limpia y elegante. Ideal urbano formal.</p>
+            <div class="meta">
+              <strong>USD 29</strong>
+              <span>S–XL</span>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="#contacto">Comprar</a>
+              <a class="btn" href="#talles">Talles</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="product">
+          <div class="thumb">
+            <span class="pill">PIMA · Oversize</span>
+            <img src="https://images.unsplash.com/photo-1520975869769-7c2459c6b059?auto=format&fit=crop&w=1400&q=80" alt="Remera oversize gris" />
+          </div>
+          <div class="body">
+            <div class="name">Remera Oversize Gris</div>
+            <p class="tiny">Gris piedra: sobria, moderna y fácil de combinar.</p>
+            <div class="meta">
+              <strong>USD 29</strong>
+              <span>S–XL</span>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="#contacto">Comprar</a>
+              <a class="btn" href="#talles">Talles</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALIDAD -->
+  <section id="calidad">
+    <div class="container">
+      <div class="section-title">
+        <h2>Calidad</h2>
+        <p>Hechas para durar.</p>
+      </div>
+
+      <div class="card">
+        <h3>Materiales y terminación</h3>
+        <p>
+          Usamos algodón <strong>PIMA</strong> por su suavidad y resistencia.
+          Costuras reforzadas y un corte pensado para mantener la forma.
+          Menos piezas, mejores decisiones: el foco está en el producto.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALLES -->
+  <section id="talles">
+    <div class="container">
+      <div class="section-title">
+        <h2>Guía de talles</h2>
+        <p>Referencia rápida (ajustamos con tu tabla real).</p>
+      </div>
+
+      <div class="table-wrap" role="region" aria-label="Tabla de talles">
+        <table>
+          <thead>
+            <tr>
+              <th>Talle</th>
+              <th>Pecho (cm)</th>
+              <th>Largo (cm)</th>
+              <th>Hombros (cm)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>S</td><td>56</td><td>72</td><td>52</td></tr>
+            <tr><td>M</td><td>58</td><td>74</td><td>54</td></tr>
+            <tr><td>L</td><td>60</td><td>76</td><td>56</td></tr>
+            <tr><td>XL</td><td>62</td><td>78</td><td>58</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="tiny" style="margin-top:12px">
+        Tip: si estás entre dos talles y querés más caída oversize, elegí el más grande.
+      </p>
+    </div>
+  </section>
+
+  <!-- CÓMO COMPRAR -->
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>Compra simple</h2>
+        <p>Elegís, pagás, enviamos.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div>
+            <h3 style="margin:0 0 6px; font-size:14px; text-transform:uppercase; letter-spacing:.06em;">Elegí tu talle</h3>
+            <p style="margin:0; color:var(--muted); font-size:14px; line-height:1.6;">Usá la guía y seleccioná color + talle.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div>
+            <h3 style="margin:0 0 6px; font-size:14px; text-transform:uppercase; letter-spacing:.06em;">Pagá online</h3>
+            <p style="margin:0; color:var(--muted); font-size:14px; line-height:1.6;">Checkout rápido y seguro.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div>
+            <h3 style="margin:0 0 6px; font-size:14px; text-transform:uppercase; letter-spacing:.06em;">Envío a Argentina</h3>
+            <p style="margin:0; color:var(--muted); font-size:14px; line-height:1.6;">Despachamos y te llega a tu puerta.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO / CTA FINAL -->
+  <section id="contacto">
+    <div class="container">
+      <div class="card" style="display:grid; grid-template-columns:1.2fr .8fr; gap:16px; align-items:center">
+        <div>
+          <h3 style="margin:0 0 10px; font-size:16px; text-transform:uppercase; letter-spacing:.08em;">Listo para elevar el básico</h3>
+          <p style="margin:0; color:var(--muted); line-height:1.6">
+            Si querés, conectamos esto con tu tienda (Shopify / Tiendanube / etc.) y lo dejamos listo para vender.
+          </p>
+        </div>
+        <div style="display:flex; gap:10px; justify-content:flex-end; flex-wrap:wrap">
+          <!-- Cambiá por link real de checkout o WhatsApp si lo usás como soporte -->
+          <a class="btn primary" href="#coleccion">Comprar</a>
+          <a class="btn" href="mailto:ventas@elite.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:10px"><span class="mark">E</span><span>ELITE</span></div>
+          <p class="tiny">Remeras oversize de algodón PIMA premium. Urbano formal. Argentina.</p>
+          <p class="tiny" style="margin-top:10px">© <span id="year"></span> ELITE. Todos los derechos reservados.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#coleccion">Colección</a>
+          <a href="#calidad">Calidad</a>
+          <a href="#talles">Talles</a>
+          <a href="#contacto">Contacto</a>
+          <a href="#">Políticas</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
